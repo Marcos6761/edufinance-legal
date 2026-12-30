@@ -47,8 +47,9 @@ pontuação e nível, ativos marcados como favoritos, valores que você digita n
 carteira. A maior parte dessas informações fica apenas no seu aparelho.</p>
 
 <p><strong>Dados da assinatura:</strong> se você assinar o plano premium, guardamos o status da
-assinatura, o plano escolhido, a data de validade e os identificadores da compra gerados pelo
-Google Play.</p>
+assinatura, o plano escolhido, a data de validade e os identificadores da compra. Para compras
+feitas pelo aplicativo Android, esses identificadores vêm do Google Play; para assinaturas
+contratadas fora do aplicativo, vêm do Stripe.</p>
 
 <p><strong>Notificações:</strong> se você autorizar notificações, guardamos o identificador do seu
 aparelho para poder enviá-las. Você pode revogar essa permissão a qualquer momento nos ajustes do
@@ -69,6 +70,12 @@ Google: nós não temos acesso a eles em momento algum.</p>
 assinatura, que usamos para liberar o conteúdo premium na sua conta do EduFinance. O tratamento
 dos seus dados pelo Google Play é regido pela política de privacidade do próprio Google.</p>
 
+<p>Assinaturas contratadas fora do aplicativo Android são processadas pelo <strong>Stripe</strong>,
+que recebe os dados do cartão diretamente e os guarda sob os padrões de segurança do setor. Também
+nesse caso nenhum dado de cartão passa pelo aplicativo ou pelos nossos servidores: guardamos apenas
+os identificadores de cliente e de assinatura gerados pelo Stripe, para saber que o seu plano está
+ativo.</p>
+
 <h2>3. Por que tratamos esses dados</h2>
 
 <ul>
@@ -88,7 +95,9 @@ para o funcionamento do app:</p>
 <ul>
   <li><strong>Google (Firebase)</strong> — autenticação da conta e armazenamento do perfil.</li>
   <li><strong>Google (Drive)</strong> — armazenamento dos vídeos das aulas.</li>
-  <li><strong>Google (Google Play)</strong> — venda, cobrança e gestão das assinaturas.</li>
+  <li><strong>Google (Google Play)</strong> — venda, cobrança e gestão das assinaturas feitas pelo
+  aplicativo Android.</li>
+  <li><strong>Stripe</strong> — processamento das assinaturas contratadas fora do aplicativo.</li>
   <li><strong>Render</strong> — hospedagem do servidor do aplicativo.</li>
 </ul>
 
@@ -126,10 +135,17 @@ progresso nas aulas, sua carteira e seu histórico de uso, e não há como recup
 <strong>edufinancas.app@gmail.com</strong> a partir do endereço cadastrado no app. Nesse caso
 apagamos seus dados em até 15 dias e confirmamos por e-mail quando terminarmos.</p>
 
-<p><strong>Atenção:</strong> excluir a conta <strong>não cancela</strong> uma assinatura ativa. A
-assinatura é cobrada pelo Google Play, e só você pode cancelá-la, em
-<strong>play.google.com/store/account/subscriptions</strong> ou pelo app da Play Store. Cancele a
-assinatura antes de excluir a conta, ou a cobrança continuará.</p>
+<p><strong>Atenção, se você tem assinatura ativa.</strong> O que acontece depende de onde você
+assinou:</p>
+
+<ul>
+  <li><strong>Assinou pelo aplicativo Android:</strong> excluir a conta
+  <strong>não cancela</strong> a cobrança. Quem cobra é o Google Play, e só você pode encerrar,
+  em <strong>play.google.com/store/account/subscriptions</strong> ou pelo app da Play Store.
+  Cancele antes de excluir a conta, ou a cobrança continuará.</li>
+  <li><strong>Assinou fora do aplicativo, pelo Stripe:</strong> nós cancelamos a assinatura
+  automaticamente ao excluir a sua conta.</li>
+</ul>
 
 <p>Os registros fiscais das compras já realizadas são mantidos pelo prazo que a lei exige.</p>
 
